@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v102-tip-10-delirium';
+const CACHE = 'oznurse-v103-about-page';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -18,6 +18,8 @@ const CORE_FILES = [
   './index.html',
   './app.html',
   './about.html',
+  './about.css',
+  './media/about/avatar-option-2.jpg',
   './clinical-tips.html',
   './clinical-tips.css',
   './tips-carousel.js',
