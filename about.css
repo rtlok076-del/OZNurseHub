@@ -1,0 +1,40 @@
+/* About page: personal story layout, matching renovated typography. */
+.about-main{max-width:880px}
+.about-hero{display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:center;margin:8px 0 48px}
+.about-hero-art{margin:0}
+.about-hero-art img{display:block;width:220px;height:220px;object-fit:cover;border-radius:24px;border:1px solid var(--border);background:#fffefa}
+.about-hero .overline{margin-bottom:14px}
+.about-hero h1{font-size:clamp(34px,5vw,54px);font-weight:400;line-height:1.12;letter-spacing:-.03em;color:var(--teal);margin:0 0 12px}
+.about-hero h1 em{font-weight:400;color:#92713b}
+.about-name{font:600 16px 'DM Sans',sans-serif;color:var(--teal);margin:0 0 14px}
+.about-hero .lede{max-width:40rem;font-size:17px;color:var(--muted);margin:0;line-height:1.6}
+.about-section{margin:0 0 40px}
+.about-section h2{font-size:28px;font-weight:400;line-height:1.25;color:var(--teal);margin:0 0 12px}
+.about-section p{font-size:16px;line-height:1.65;margin:0 0 12px}
+.about-section p:last-child{margin-bottom:0}
+.about-pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 0;padding:0;list-style:none}
+.about-pillar{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:20px 22px;min-width:0}
+a.about-pillar{text-decoration:none;color:inherit;display:block}
+a.about-pillar:hover{box-shadow:0 10px 25px #193c3509;transform:translateY(-2px)}
+.about-pillar h3{font-size:22px;font-weight:400;line-height:1.25;color:var(--teal);margin:0 0 8px}
+.about-pillar p{font-size:15px;line-height:1.6;color:var(--muted);margin:0}
+.about-pillar .about-link{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;color:var(--teal)}
+.about-disclaimer{background:var(--teal-pale,#eaf2ec);border-left:4px solid var(--teal);border-radius:12px;padding:18px 22px;margin:0 0 40px}
+.about-disclaimer h2{font-size:22px;margin:0 0 8px;color:var(--teal)}
+.about-disclaimer p{font-size:15px;line-height:1.65;margin:0 0 8px}
+.about-disclaimer p:last-child{margin-bottom:0}
+.about-subscribe{margin:0 0 40px;padding-top:8px;border-top:1px solid var(--border)}
+.about-privacy{border-top:1px solid var(--border);padding-top:24px;margin:0 0 16px}
+.about-privacy h2{font-size:22px;color:var(--teal);margin:0 0 10px}
+.about-privacy p{font-size:14px;line-height:1.65;color:var(--muted);margin:0}
+[data-theme="dark"] .about-hero h1 em{color:var(--gold)}
+[data-theme="dark"] .about-hero-art img{background:#12302b;border-color:var(--border)}
+[data-theme="dark"] .about-pillar{background:#1f2937}
+[data-theme="dark"] a.about-pillar:hover{box-shadow:none}
+[data-theme="dark"] .about-disclaimer{background:#12302b}
+@media(max-width:700px){
+  .about-hero{grid-template-columns:1fr;gap:22px;margin-bottom:36px}
+  .about-hero-art img{width:180px;height:180px}
+  .about-pillars{grid-template-columns:minmax(0,1fr)}
+  .about-hero h1{font-size:34px}
+}
