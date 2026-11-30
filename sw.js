@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v103-about-page';
+const CACHE = 'oznurse-v104-easy-crossing';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -65,6 +65,8 @@ const CORE_FILES = [
   './media/fox-half-risk-tonic.jpg',
   './fable-orchards-best-year.html',
   './media/orchards-best-year.jpg',
+  './fable-the-easy-crossing.html',
+  './media/the-easy-crossing.jpg',
   './app-home.css',
   './app-shell.js',
   './site-theme.css',
