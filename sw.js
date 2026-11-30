@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v105-tip-12-write-it-right';
+const CACHE = 'oznurse-v106-same-care-every-patient';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -29,6 +29,7 @@ const CORE_FILES = [
   './clinical-tip-first-day-placement-checklist.html',
   './clinical-tip-track-your-clinical-skills.html',
   './clinical-tip-total-a-fluid-balance-chart.html',
+  './clinical-tip-same-care-every-patient.html',
   './clinical-tip-write-it-right-speak-up-safely.html',
   './media/make-an-isbar-call.jpg',
   './media/spot-the-deteriorating-patient.jpg',
@@ -40,6 +41,7 @@ const CORE_FILES = [
   './media/what-is-antt.jpg',
   './media/check-the-trend.jpg',
   './media/delirium-isnt-always-loud.jpg',
+  './media/same-care-every-patient.jpg',
   './media/tip-12-write-it-right-speak-up-safely.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
