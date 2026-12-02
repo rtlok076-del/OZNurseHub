@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v106-same-care-every-patient';
+const CACHE = 'oznurse-v107-tips-13-to-18';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -31,6 +31,12 @@ const CORE_FILES = [
   './clinical-tip-total-a-fluid-balance-chart.html',
   './clinical-tip-same-care-every-patient.html',
   './clinical-tip-write-it-right-speak-up-safely.html',
+  './clinical-tip-heatwave-shift.html',
+  './clinical-tip-new-grads-still-no-jobs.html',
+  './clinical-tip-check-the-sats-probe-first.html',
+  './clinical-tip-leave-the-bed-low.html',
+  './clinical-tip-sit-them-up-before-they-swallow.html',
+  './clinical-tip-shes-not-the-interpreter.html',
   './media/make-an-isbar-call.jpg',
   './media/spot-the-deteriorating-patient.jpg',
   './media/check-the-patient-id.jpg',
@@ -43,6 +49,12 @@ const CORE_FILES = [
   './media/delirium-isnt-always-loud.jpg',
   './media/same-care-every-patient.jpg',
   './media/tip-12-write-it-right-speak-up-safely.jpg',
+  './media/heatwave-shift.jpg',
+  './media/new-grads-still-no-jobs.jpg',
+  './media/check-the-sats-probe-first.jpg',
+  './media/leave-the-bed-low.jpg',
+  './media/sit-them-up-before-they-swallow.jpg',
+  './media/shes-not-the-interpreter.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
   './fable-fox-and-rook.html',

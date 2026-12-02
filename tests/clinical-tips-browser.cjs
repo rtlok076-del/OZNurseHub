@@ -12,14 +12,14 @@ const base = process.env.BASE_URL || 'http://127.0.0.1:8765';
    await page.goto(base+'/clinical-tips.html');
    const tip=page.getByRole('button',{name:'Got it',exact:true});
    if(await tip.isVisible()) await tip.click();
-   assert.equal(await page.locator('.tips-video-card').count(),12);
+   assert.equal(await page.locator('.tips-video-card').count(),18);
    assert.equal(await page.locator('video').count(),0,'Library loads posters, not players');
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    for (const card of await page.locator('.tips-video-card').all()) await card.scrollIntoViewIfNeeded();
    await page.waitForFunction(()=>[...document.querySelectorAll('.tips-preview img')].every(i=>i.complete&&i.naturalWidth>0));
    assert(await page.locator('.tips-preview img').evaluateAll(images=>images.every(i=>i.complete&&i.naturalWidth>0)));
    await page.screenshot({path:`tests/tips-library-${width}-${colorScheme}.png`,fullPage:true});
-   for(const [slug,duration] of [['spot-the-deteriorating-patient',47],['make-an-isbar-call',55],['check-the-patient-id',53],['first-day-placement-checklist',45],['track-your-clinical-skills',44],['total-a-fluid-balance-chart',55],['same-care-every-patient',50],['write-it-right-speak-up-safely',50]]) {
+   for(const [slug,duration,w,h] of [['spot-the-deteriorating-patient',47,720,1280],['make-an-isbar-call',55,720,1280],['check-the-patient-id',53,720,1280],['first-day-placement-checklist',45,720,1280],['track-your-clinical-skills',44,720,1280],['total-a-fluid-balance-chart',55,720,1280],['same-care-every-patient',50,720,1280],['write-it-right-speak-up-safely',50,720,1280],['heatwave-shift',59,1080,1920],['new-grads-still-no-jobs',52,1080,1920],['check-the-sats-probe-first',55,1080,1920],['leave-the-bed-low',45,1080,1920],['sit-them-up-before-they-swallow',51,1080,1920],['shes-not-the-interpreter',50,1080,1920]]) {
    media.length=0;
    await page.locator(`.tips-video-card[href="clinical-tip-${slug}.html"]`).click();
    await page.waitForURL(`**/clinical-tip-${slug}.html`);
@@ -31,7 +31,7 @@ const base = process.env.BASE_URL || 'http://127.0.0.1:8765';
    assert.equal(await page.locator('video').getAttribute('preload'),'none');
    await page.locator('video').evaluate(async v=>{v.muted=true;await v.play()});
    await page.waitForFunction(()=>document.querySelector('video').currentTime>.2);
-   assert(await page.locator('video').evaluate((v,d)=>v.videoWidth===720&&v.videoHeight===1280&&v.duration>d&&v.duration<d+1&&!v.error,duration));
+   assert(await page.locator('video').evaluate((v,spec)=>v.videoWidth===spec.w&&v.videoHeight===spec.h&&v.duration>spec.d&&v.duration<spec.d+1&&!v.error,{d:duration,w,h}));
    await page.locator('video').evaluate(v=>{v.pause();v.currentTime=0});
    assert.equal(await page.locator('a[href$=".mp4"]').count(),0);
    await page.screenshot({path:`tests/${slug}-${width}-${colorScheme}.png`,fullPage:true});
