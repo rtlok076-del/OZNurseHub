@@ -79,3 +79,8 @@
 .book-crossing .book-cover { background:#e8efe4; color:#1e3d32; }
 .book-crossing .cover-art img { object-position:50% 40%; }
 .book-crossing .cover-type h2 { font-size:26px; }
+.book-shed .book-cover { background:#f3e6ea; color:#4a2432; }
+.book-shed .cover-art img { object-position:50% 45%; }
+.book-baker .book-cover { background:#efe6f3; color:#3a2a4a; }
+.book-baker .cover-art img { object-position:50% 40%; }
+.book-baker .cover-type h2 { font-size:26px; }

@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v108-nurse-wrapped-2026';
+const CACHE = 'oznurse-v109-shed-gate-bakers';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -83,6 +83,10 @@ const CORE_FILES = [
   './media/orchards-best-year.jpg',
   './fable-the-easy-crossing.html',
   './media/the-easy-crossing.jpg',
+  './fable-the-shed-gate.html',
+  './media/the-shed-gate.jpg',
+  './fable-the-bakers-first-number.html',
+  './media/the-bakers-first-number.jpg',
   './nurse-wrapped-2026.html',
   './media/nurse-wrapped-2026.jpg',
   './app-home.css',
