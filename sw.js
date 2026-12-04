@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v107-tips-13-to-18';
+const CACHE = 'oznurse-v108-nurse-wrapped-2026';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -83,6 +83,8 @@ const CORE_FILES = [
   './media/orchards-best-year.jpg',
   './fable-the-easy-crossing.html',
   './media/the-easy-crossing.jpg',
+  './nurse-wrapped-2026.html',
+  './media/nurse-wrapped-2026.jpg',
   './app-home.css',
   './app-shell.js',
   './site-theme.css',
