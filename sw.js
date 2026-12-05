@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v109-shed-gate-bakers';
+const CACHE = 'oznurse-v110-before-you-ring-the-doctor';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -37,6 +37,7 @@ const CORE_FILES = [
   './clinical-tip-leave-the-bed-low.html',
   './clinical-tip-sit-them-up-before-they-swallow.html',
   './clinical-tip-shes-not-the-interpreter.html',
+  './clinical-tip-before-you-ring-the-doctor.html',
   './media/make-an-isbar-call.jpg',
   './media/spot-the-deteriorating-patient.jpg',
   './media/check-the-patient-id.jpg',
@@ -55,6 +56,7 @@ const CORE_FILES = [
   './media/leave-the-bed-low.jpg',
   './media/sit-them-up-before-they-swallow.jpg',
   './media/shes-not-the-interpreter.jpg',
+  './media/before-you-ring-the-doctor.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
   './fable-fox-and-rook.html',
