@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v110-before-you-ring-the-doctor';
+const CACHE = 'oznurse-v111-the-first-question';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -89,6 +89,8 @@ const CORE_FILES = [
   './media/the-shed-gate.jpg',
   './fable-the-bakers-first-number.html',
   './media/the-bakers-first-number.jpg',
+  './fable-the-first-question.html',
+  './media/the-first-question.jpg',
   './nurse-wrapped-2026.html',
   './media/nurse-wrapped-2026.jpg',
   './app-home.css',
