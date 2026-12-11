@@ -12,14 +12,14 @@ const base = process.env.BASE_URL || 'http://127.0.0.1:8765';
    await page.goto(base+'/clinical-tips.html');
    const tip=page.getByRole('button',{name:'Got it',exact:true});
    if(await tip.isVisible()) await tip.click();
-   assert.equal(await page.locator('.tips-video-card').count(),19);
+   assert.equal(await page.locator('.tips-video-card').count(),20);
    assert.equal(await page.locator('video').count(),0,'Library loads posters, not players');
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    for (const card of await page.locator('.tips-video-card').all()) await card.scrollIntoViewIfNeeded();
    await page.waitForFunction(()=>[...document.querySelectorAll('.tips-preview img')].every(i=>i.complete&&i.naturalWidth>0));
    assert(await page.locator('.tips-preview img').evaluateAll(images=>images.every(i=>i.complete&&i.naturalWidth>0)));
    await page.screenshot({path:`tests/tips-library-${width}-${colorScheme}.png`,fullPage:true});
-   for(const [slug,duration,w,h] of [['spot-the-deteriorating-patient',47,720,1280],['make-an-isbar-call',55,720,1280],['check-the-patient-id',53,720,1280],['first-day-placement-checklist',45,720,1280],['track-your-clinical-skills',44,720,1280],['total-a-fluid-balance-chart',55,720,1280],['same-care-every-patient',50,720,1280],['write-it-right-speak-up-safely',50,720,1280],['heatwave-shift',59,1080,1920],['new-grads-still-no-jobs',52,1080,1920],['check-the-sats-probe-first',55,1080,1920],['leave-the-bed-low',45,1080,1920],['sit-them-up-before-they-swallow',51,1080,1920],['shes-not-the-interpreter',50,1080,1920],['before-you-ring-the-doctor',49,1080,1920]]) {
+   for(const [slug,duration,w,h] of [['spot-the-deteriorating-patient',47,720,1280],['make-an-isbar-call',55,720,1280],['check-the-patient-id',53,720,1280],['first-day-placement-checklist',45,720,1280],['track-your-clinical-skills',44,720,1280],['total-a-fluid-balance-chart',55,720,1280],['same-care-every-patient',50,720,1280],['write-it-right-speak-up-safely',50,720,1280],['heatwave-shift',59,1080,1920],['new-grads-still-no-jobs',52,1080,1920],['check-the-sats-probe-first',55,1080,1920],['leave-the-bed-low',45,1080,1920],['sit-them-up-before-they-swallow',51,1080,1920],['shes-not-the-interpreter',50,1080,1920],['before-you-ring-the-doctor',49,1080,1920],['when-the-systems-go-down',50,1080,1920]]) {
    media.length=0;
    await page.locator(`.tips-video-card[href="clinical-tip-${slug}.html"]`).click();
    await page.waitForURL(`**/clinical-tip-${slug}.html`);

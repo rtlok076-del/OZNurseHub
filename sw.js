@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v111-the-first-question';
+const CACHE = 'oznurse-v112-when-the-systems-go-down';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -38,6 +38,7 @@ const CORE_FILES = [
   './clinical-tip-sit-them-up-before-they-swallow.html',
   './clinical-tip-shes-not-the-interpreter.html',
   './clinical-tip-before-you-ring-the-doctor.html',
+  './clinical-tip-when-the-systems-go-down.html',
   './media/make-an-isbar-call.jpg',
   './media/spot-the-deteriorating-patient.jpg',
   './media/check-the-patient-id.jpg',
@@ -57,6 +58,7 @@ const CORE_FILES = [
   './media/sit-them-up-before-they-swallow.jpg',
   './media/shes-not-the-interpreter.jpg',
   './media/before-you-ring-the-doctor.jpg',
+  './media/when-the-systems-go-down.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
   './fable-fox-and-rook.html',
