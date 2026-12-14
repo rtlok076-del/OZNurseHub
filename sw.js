@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v113-corridor-care';
+const CACHE = 'oznurse-v114-the-empty-shout';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -94,7 +94,9 @@ const CORE_FILES = [
   './fable-the-bakers-first-number.html',
   './media/the-bakers-first-number.jpg',
   './fable-the-first-question.html',
+  './fable-the-empty-shout.html',
   './media/the-first-question.jpg',
+  './media/the-empty-shout.jpg',
   './nurse-wrapped-2026.html',
   './media/nurse-wrapped-2026.jpg',
   './app-home.css',

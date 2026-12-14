@@ -86,3 +86,5 @@
 .book-baker .cover-type h2 { font-size:26px; }
 .book-question .book-cover { background:#f6edd4; color:#3f3420; }
 .book-question .cover-art img { object-position:50% 45%; }
+.book-shout .book-cover { background:#e7f0e4; color:#2c4030; }
+.book-shout .cover-art img { object-position:50% 42%; }
