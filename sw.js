@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v114-the-empty-shout';
+const CACHE = 'oznurse-v115-shed-gate-kit-v3';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -91,6 +91,7 @@ const CORE_FILES = [
   './media/the-easy-crossing.jpg',
   './fable-the-shed-gate.html',
   './media/the-shed-gate.jpg',
+  './media/the-shed-gate-kit-version-3.jpg',
   './fable-the-bakers-first-number.html',
   './media/the-bakers-first-number.jpg',
   './fable-the-first-question.html',
