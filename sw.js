@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v115-shed-gate-kit-v3';
+const CACHE = 'oznurse-v116-corridor-care-kit-v3';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -61,6 +61,7 @@ const CORE_FILES = [
   './media/before-you-ring-the-doctor.jpg',
   './media/when-the-systems-go-down.jpg',
   './media/corridor-care-from-the-nurses-side.jpg',
+  './media/corridor-care-kit-version-3.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
   './fable-fox-and-rook.html',
