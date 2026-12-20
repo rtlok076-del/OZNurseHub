@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v117-catheter-bag';
+const CACHE = 'oznurse-v118-frail-discharge';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -41,6 +41,7 @@ const CORE_FILES = [
   './clinical-tip-when-the-systems-go-down.html',
   './clinical-tip-corridor-care.html',
   './clinical-tip-catheter-bag.html',
+  './clinical-tip-frail-discharge.html',
   './media/make-an-isbar-call.jpg',
   './media/spot-the-deteriorating-patient.jpg',
   './media/check-the-patient-id.jpg',
@@ -64,6 +65,7 @@ const CORE_FILES = [
   './media/corridor-care-from-the-nurses-side.jpg',
   './media/corridor-care-kit-version-3.jpg',
   './media/catheter-bag-below-the-bladder.jpg',
+  './media/getting-a-frail-patient-ready-to-go-home.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
   './fable-fox-and-rook.html',
