@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v118-frail-discharge';
+const CACHE = 'oznurse-v119-the-wrong-nod';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -101,8 +101,10 @@ const CORE_FILES = [
   './media/the-bakers-first-number.jpg',
   './fable-the-first-question.html',
   './fable-the-empty-shout.html',
+  './fable-the-wrong-nod.html',
   './media/the-first-question.jpg',
   './media/the-empty-shout.jpg',
+  './media/the-wrong-nod.jpg',
   './nurse-wrapped-2026.html',
   './media/nurse-wrapped-2026.jpg',
   './app-home.css',
