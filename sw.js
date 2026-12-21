@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v118-frail-discharge';
+const CACHE = 'oznurse-v119-resources-seo';
 
 const CORE_FILES = [
   './shift-sim/',
