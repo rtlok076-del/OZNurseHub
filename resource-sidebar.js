@@ -45,9 +45,13 @@
   const floatingResources = standalone || document.body.classList.contains('resources-page');
   if (floatingResources) {
     // Keep a stable marker in the document when the same disclosure becomes fixed.
-    const slot = document.createElement('div');
+    const existingSlot = document.querySelector('.resource-browse-slot');
+    const slot = existingSlot || document.createElement('div');
     slot.className = 'resource-browse-slot';
-    (standalone ? main : document.querySelector('.hero-banner, .hero')).before(slot);
+    slot.removeAttribute('aria-hidden');
+    if (!existingSlot) {
+      (standalone ? main : document.querySelector('.hero-banner, .hero')).before(slot);
+    }
     slot.append(panel);
     panel.classList.add('resource-browse');
     summary.innerHTML = '<span class="resource-browse-label">Browse resources</span><span class="resource-browse-arrow" aria-hidden="true">▼</span>';
