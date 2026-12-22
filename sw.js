@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v119-the-wrong-nod';
+const CACHE = 'oznurse-v120-night-checks';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -42,6 +42,7 @@ const CORE_FILES = [
   './clinical-tip-corridor-care.html',
   './clinical-tip-catheter-bag.html',
   './clinical-tip-frail-discharge.html',
+  './clinical-tip-night-checks.html',
   './media/make-an-isbar-call.jpg',
   './media/spot-the-deteriorating-patient.jpg',
   './media/check-the-patient-id.jpg',
@@ -66,6 +67,7 @@ const CORE_FILES = [
   './media/corridor-care-kit-version-3.jpg',
   './media/catheter-bag-below-the-bladder.jpg',
   './media/getting-a-frail-patient-ready-to-go-home.jpg',
+  './media/why-we-still-check-on-you-at-night.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
   './fable-fox-and-rook.html',
