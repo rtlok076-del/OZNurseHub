@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v120-night-checks';
+const CACHE = 'oznurse-v121-news-2026-12-22';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -43,6 +43,7 @@ const CORE_FILES = [
   './clinical-tip-catheter-bag.html',
   './clinical-tip-frail-discharge.html',
   './clinical-tip-night-checks.html',
+  './news-2026-12-22.html',
   './media/make-an-isbar-call.jpg',
   './media/spot-the-deteriorating-patient.jpg',
   './media/check-the-patient-id.jpg',
@@ -68,6 +69,7 @@ const CORE_FILES = [
   './media/catheter-bag-below-the-bladder.jpg',
   './media/getting-a-frail-patient-ready-to-go-home.jpg',
   './media/why-we-still-check-on-you-at-night.jpg',
+  './media/oznursehub-news-22-dec-2026.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
   './fable-fox-and-rook.html',
