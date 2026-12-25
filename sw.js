@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v122-brain-sheet';
+const CACHE = 'oznurse-v123-cannula-site';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -44,6 +44,7 @@ const CORE_FILES = [
   './clinical-tip-frail-discharge.html',
   './clinical-tip-night-checks.html',
   './clinical-tip-brain-sheet.html',
+  './clinical-tip-cannula-site.html',
   './news-2026-12-22.html',
   './media/make-an-isbar-call.jpg',
   './media/spot-the-deteriorating-patient.jpg',
@@ -71,6 +72,7 @@ const CORE_FILES = [
   './media/getting-a-frail-patient-ready-to-go-home.jpg',
   './media/why-we-still-check-on-you-at-night.jpg',
   './media/plan-your-shift-on-one-page.jpg',
+  './media/check-the-cannula-site.jpg',
   './media/oznursehub-news-22-dec-2026.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
