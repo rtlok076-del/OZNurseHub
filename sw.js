@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v124-mouth-care';
+const CACHE = 'oznurse-v125-news-2026-12-31';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -47,6 +47,7 @@ const CORE_FILES = [
   './clinical-tip-cannula-site.html',
   './clinical-tip-mouth-care.html',
   './news-2026-12-22.html',
+  './news-2026-12-31.html',
   './media/make-an-isbar-call.jpg',
   './media/spot-the-deteriorating-patient.jpg',
   './media/check-the-patient-id.jpg',
@@ -76,6 +77,7 @@ const CORE_FILES = [
   './media/check-the-cannula-site.jpg',
   './media/dont-skip-mouth-care.jpg',
   './media/oznursehub-news-22-dec-2026.jpg',
+  './media/oznursehub-news-31-dec-2026.jpg',
   './fables.html',
   './fable-merchants-crossroads.html',
   './fable-fox-and-rook.html',
