@@ -1,5 +1,5 @@
 // OzNurseHub — Service Worker
-const CACHE = 'oznurse-v125-news-2026-12-31';
+const CACHE = 'oznurse-v126-two-open-doors';
 
 const CORE_FILES = [
   './shift-sim/',
@@ -114,9 +114,11 @@ const CORE_FILES = [
   './fable-the-first-question.html',
   './fable-the-empty-shout.html',
   './fable-the-wrong-nod.html',
+  './fable-the-two-open-doors.html',
   './media/the-first-question.jpg',
   './media/the-empty-shout.jpg',
   './media/the-wrong-nod.jpg',
+  './media/the-two-open-doors.jpg',
   './nurse-wrapped-2026.html',
   './media/nurse-wrapped-2026.jpg',
   './app-home.css',
